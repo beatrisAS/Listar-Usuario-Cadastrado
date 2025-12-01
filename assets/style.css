@@ -1,0 +1,90 @@
+/* Cores baseadas nos mockups */
+:root {
+    --admin-primary: #00AEEF; /* Azul/Ciano principal */
+    --admin-primary-dark: #007BFF; /* Azul do botão */
+    --admin-text-light: #FFFFFF;
+    --admin-bg-light: #F4F4F4;
+    --admin-border: #DDDDDD;
+}
+
+body {
+    background-color: var(--admin-bg-light);
+}
+
+/* --- Estilo ADMListarCadastrado --- */
+.container-admin {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: var(--admin-text-light);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.admin-header {
+    background-color: var(--admin-primary);
+    color: var(--admin-text-light);
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 15px 25px;
+    border-radius: 8px 8px 0 0;
+    text-align: center;
+}
+
+.admin-content {
+    padding: 20px;
+}
+
+.admin-table-header {
+    background-color: var(--admin-primary-dark);
+    color: var(--admin-text-light);
+}
+.admin-table-header th {
+    font-weight: 500;
+}
+
+/* --- Estilo ADMVisualizarCadastro --- */
+.container-admin-view {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #FFFFFF;
+    border: 1px solid var(--admin-border);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    overflow: hidden; /* Para conter o header */
+}
+
+.admin-content-view {
+    padding: 30px;
+}
+
+.section-title {
+    color: var(--admin-primary);
+    font-weight: 600;
+    border-bottom: 2px solid var(--admin-border);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.info-bar {
+    background-color: var(--admin-primary);
+    color: var(--admin-text-light);
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.admin-table-header-small {
+    background-color: var(--admin-primary-dark);
+    color: var(--admin-text-light);
+    font-size: 0.9rem;
+}
+
+.table {
+    border: 1px solid #dee2e6;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
